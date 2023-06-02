@@ -6,7 +6,7 @@ JengaGame is a first-person game where players scale levels comprised of indepen
 
 ## Grappling gun
 
-Point and shoot. The gun does a raycast and then applies equal but opposite forces to the player and the object they hit, bringing them together, until they are in contact. If you hit an object of exactly even mass to yourself, with a clear line of sight, you'd wind up meeting exactly in the middle; since most level elements are heavier in you, this doesn't happen, but you can and will move things, and you need to understand the structure of the level well enough to anticipate the consequences of your actions. (You will frequently fail to anticipate those consequences, of course; this should be very funny.) The behavior of the gun also means that it will just pull lighter objects toward you, which may be something we can work with.
+Point and shoot. The gun does a raycast and then applies equal but opposite forces to the player and the object they hit, bringing them together, until they are in contact. If you hit an object of exactly even mass to yourself, with a clear line of sight, you'd wind up meeting exactly in the middle; since most level elements are heavier than you, this doesn't happen, but you can and will move things, and you need to understand the structure of the level well enough to anticipate the consequences of your actions. (You will frequently fail to anticipate those consequences, of course; this should be very funny.) The behavior of the gun also means that it will just pull lighter objects toward you, which may be something we can work with.
 
 ## Goal crystal
 
